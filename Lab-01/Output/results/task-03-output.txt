@@ -1,0 +1,8 @@
+=== Lab 01 - Exercise 5: Refresh Verification ===
+Website            : https://www.python.org/
+Title before refresh: Welcome to Python.org
+Title after refresh : Welcome to Python.org
+
+Result: the title remained the SAME before and after refresh - PASS
+Screenshots saved in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-01\Output\screenshots
+Browser closed with quit().

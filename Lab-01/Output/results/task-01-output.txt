@@ -1,0 +1,19 @@
+=== Lab 01 - Exercise 3: Three Website Navigation ===
+
+Website 1
+   Title       : Google
+   Current URL : https://www.google.com/
+
+Website 2
+   Title       : Wikipedia
+   Current URL : https://www.wikipedia.org/
+
+Website 3
+   Title       : Welcome to Python.org
+   Current URL : https://www.python.org/
+
+After back() twice   -> Google | https://www.google.com/
+After forward() once -> Wikipedia | https://www.wikipedia.org/
+
+Screenshots saved in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-01\Output\screenshots
+Browser closed with quit().

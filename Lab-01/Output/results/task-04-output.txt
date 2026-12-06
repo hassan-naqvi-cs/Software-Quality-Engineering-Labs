@@ -1,0 +1,11 @@
+=== Lab 01 - Exercise 6: Complete Navigation Test ===
+Browser launched and maximized.
+
+[1] First website  -> Title: Google | URL: https://www.google.com/
+[2] Second website -> Title: Wikipedia | URL: https://www.wikipedia.org/
+[3] After back()    -> Title: Google
+[4] After forward() -> Title: Wikipedia
+[5] After refresh() -> Title: Wikipedia
+
+Screenshots saved in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-01\Output\screenshots
+Browser closed with quit().

@@ -1,0 +1,13 @@
+=== Lab 01 - Exercise 4: Browser History ===
+Page 1 opened: Selenium
+Page 2 opened: Python 3.15.2 documentation
+Page 3 opened: W3Schools Online Web Tutorials
+
+After back() twice   : Selenium
+   Expected page 1   : Selenium -> PASS
+After forward() once : Python 3.15.2 documentation
+   Expected page 2   : Python 3.15.2 documentation -> PASS
+
+History order: page 1 -> page 2 -> page 3 -> back x2 = page 1 -> forward = page 2
+Screenshots saved in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-01\Output\screenshots
+Browser closed with quit().
