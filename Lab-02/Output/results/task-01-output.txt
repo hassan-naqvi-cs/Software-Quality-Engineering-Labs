@@ -1,0 +1,20 @@
+=== Lab 02 - Exercise 3: Count Links on Wikipedia ===
+Page opened: Wikipedia
+
+Total number of links (<a> elements): 384
+Visible links on screen              : 29
+
+First 10 visible links:
+    1. English 7,267,000+ articles              -> https://en.wikipedia.org/
+    2. 日本語 1,528,000+ 記事                        -> https://ja.wikipedia.org/
+    3. Deutsch 3.168.000+ Artikel               -> https://de.wikipedia.org/
+    4. Русский 2 130 000+ статей                -> https://ru.wikipedia.org/
+    5. Français 2 790 000+ articles             -> https://fr.wikipedia.org/
+    6. Español 2.151.000+ artículos             -> https://es.wikipedia.org/
+    7. 中文 1,567,000+ 条目 / 條目                    -> https://zh.wikipedia.org/
+    8. Italiano 1.997.000+ voci                 -> https://it.wikipedia.org/
+    9. فارسی ۱٬۱۰۴٬۰۰۰+ مقاله                   -> https://fa.wikipedia.org/
+   10. Polski 1 715 000+ haseł                  -> https://pl.wikipedia.org/
+
+Screenshot saved (links outlined in red): C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-02\Output\screenshots\task-01-output.png
+Browser closed.

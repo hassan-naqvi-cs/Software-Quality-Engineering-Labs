@@ -1,0 +1,15 @@
+=== Lab 02 - Exercise 6: Table Cell with XPath ===
+Page opened: HTML Tables
+
+Rows in table 'customers': 7
+   tr[1]: Company Contact Country
+   tr[2]: Alfreds Futterkiste Maria Anders Germany
+   tr[3]: Centro comercial Moctezuma Francisco Chang Mexico
+   tr[4]: Ernst Handel Roland Mendel Austria
+
+XPath used : //table[@id='customers']//tr[3]/td[2]
+Cell text  : Francisco Chang
+Note: the header row counts as tr[1], so tr[3] is the 2nd data row.
+
+Screenshot saved (cell outlined): C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-02\Output\screenshots\task-04-output.png
+Browser closed.

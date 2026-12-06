@@ -1,0 +1,24 @@
+=== Lab 02 - Exercise 4: Locate a Username Field ===
+Login page opened: The Internet | https://the-internet.herokuapp.com/login
+
+Found with By.ID           'username'
+   tag = input, id = username, name = username, type = text
+
+Found with By.NAME         'username'
+   tag = input, id = username, name = username, type = text
+
+Found with By.CSS_SELECTOR 'input#username'
+   tag = input, id = username, name = username, type = text
+
+Found with By.XPATH        '//input[@name='username']'
+   tag = input, id = username, name = username, type = text
+
+Found with By.TAG_NAME     'input'
+   tag = input, id = username, name = username, type = text
+
+All strategies returned the SAME username field: True
+By.LINK_TEXT 'Elemental Selenium' -> https://elementalselenium.com/
+By.PARTIAL_LINK_TEXT 'Elemental'   -> Elemental Selenium
+
+Screenshot saved (username field outlined): C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-02\Output\screenshots\task-02-output.png
+Browser closed.
