@@ -1,0 +1,21 @@
+=== Lab 07 - Task 19: Required Field Validation ===
+Page opened: demosite
+
+First Name border colour before submit: rgb(222, 226, 230)
+
+Field        | valueMissing | Border colour after submit      | validationMessage
+----------------------------------------------------------------------------------------------------
+First Name   | True         | rgb(220, 53, 69)                | Please fill out this field.
+Last Name    | True         | rgb(220, 53, 69)                | Please fill out this field.
+Mobile       | True         | rgb(220, 53, 69)                | Please fill out this field.
+Gender       | True         | label colour: rgba(220, 53, 69, 1) | Please select one of these options.
+Email (opt.) | False        | rgb(25, 135, 84)                | (not required)
+
+Form class after submit       : was-validated
+Confirmation modal displayed  : False
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-07\Output\screenshots\task-01-output.png
+
+Observation: the empty form was blocked and every required field reported
+valueMissing = True with a browser validation message and red highlighting.
+Overall result: PASS
+Browser closed.

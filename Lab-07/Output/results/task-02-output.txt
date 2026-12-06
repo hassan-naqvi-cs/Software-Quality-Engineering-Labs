@@ -1,0 +1,17 @@
+=== Lab 07 - Task 20: Phone Number must not accept alphabets ===
+Page opened: demosite
+Field attributes -> type: text | pattern: \d* | minlength: 10 | maxlength: 10
+
+Input        | Valid? | patternMismatch | Border colour         | Expected | Result | validationMessage
+------------------------------------------------------------------------------------------------------------------------
+abcdefghij   | False  | True            | rgb(220, 53, 69)      | invalid  | PASS   | Please match the requested format.
+12345abcde   | False  | True            | rgb(220, 53, 69)      | invalid  | PASS   | Please match the requested format.
+phone12345   | False  | True            | rgb(220, 53, 69)      | invalid  | PASS   | Please match the requested format.
+0312345678   | True   | False           | rgb(25, 135, 84)      | valid    | PASS   | -
+
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-07\Output\screenshots\task-02-output.png
+
+Observation: inputs containing letters fail the field's pattern rule, so the
+browser marks the field invalid and blocks submission; 10 digits are accepted.
+Overall result: PASS
+Browser closed.

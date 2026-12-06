@@ -1,0 +1,29 @@
+=== Lab 06 - Task 3: Timestamped Screenshot on Test Failure ===
+test_1_google_title (__main__.WebsiteTests.test_1_google_title)
+PASS expected: Google title contains 'Google'. ... ok
+test_2_wikipedia_search_box (__main__.WebsiteTests.test_2_wikipedia_search_box)
+PASS expected: Wikipedia search box is displayed. ... ok
+test_3_intentional_failure (__main__.WebsiteTests.test_3_intentional_failure)
+FAIL on purpose: Wikipedia title does not contain 'Facebook'. ... 
+   >> Test FAILED - screenshot saved: task-03-failure_test_3_intentional_failure_20261207_000934.png
+FAIL
+
+======================================================================
+FAIL: test_3_intentional_failure (__main__.WebsiteTests.test_3_intentional_failure)
+FAIL on purpose: Wikipedia title does not contain 'Facebook'.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\task_03_screenshot_on_failure.py", line 56, in wrapper
+    return test_method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\task_03_screenshot_on_failure.py", line 98, in test_3_intentional_failure
+    self.assertIn("Facebook", self.driver.title, "Demo failure to trigger the screenshot")
+AssertionError: 'Facebook' not found in 'Wikipedia' : Demo failure to trigger the screenshot
+
+----------------------------------------------------------------------
+Ran 3 tests in 25.017s
+
+FAILED (failures=1)
+
+Tests run: 3 | Failures: 1 | Errors: 0
+Failure screenshots are in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Output\screenshots

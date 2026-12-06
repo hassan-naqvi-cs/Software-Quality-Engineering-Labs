@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Registration Form - Password Confirmation Test</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f3f5f9; display: flex; justify-content: center; padding-top: 50px; }
+  form { background: #fff; padding: 28px 34px; border-radius: 8px; width: 380px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h2 { margin-top: 0; color: #1f3864; }
+  label { display: block; margin-top: 12px; font-size: 14px; color: #333; }
+  input { width: 100%; box-sizing: border-box; padding: 8px; margin-top: 4px; border: 2px solid #ced4da; border-radius: 4px; font-size: 14px; }
+  form.was-validated input:invalid { border-color: #dc3545; }
+  form.was-validated input:valid { border-color: #28a745; }
+  .error { color: #dc3545; font-size: 13px; min-height: 16px; margin-top: 4px; }
+  button { margin-top: 18px; width: 100%; padding: 10px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; font-size: 15px; cursor: pointer; }
+  #successMsg { display: none; margin-top: 14px; padding: 10px; background: #d4edda; color: #155724; border-radius: 4px; text-align: center; }
+</style>
+</head>
+<body>
+<form id="regForm" novalidate>
+  <h2>Create Account</h2>
+  <label for="username">Username</label>
+  <input id="username" name="username" required>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" required>
+  <label for="password">Password</label>
+  <input id="password" name="password" type="password" minlength="6" required>
+  <label for="confirmPassword">Confirm Password</label>
+  <input id="confirmPassword" name="confirmPassword" type="password" required>
+  <div class="error" id="confirmError"></div>
+  <button type="submit" id="registerBtn">Register</button>
+  <div id="successMsg">Registration successful!</div>
+</form>
+<script>
+  const form = document.getElementById('regForm');
+  const pwd = document.getElementById('password');
+  const confirmPwd = document.getElementById('confirmPassword');
+  const error = document.getElementById('confirmError');
+  const success = document.getElementById('successMsg');
+
+  function checkMatch() {
+    if (confirmPwd.value && confirmPwd.value !== pwd.value) {
+      confirmPwd.setCustomValidity('Passwords do not match');
+    } else {
+      confirmPwd.setCustomValidity('');
+    }
+    error.textContent = form.classList.contains('was-validated') ? confirmPwd.validationMessage : '';
+  }
+  pwd.addEventListener('input', checkMatch);
+  confirmPwd.addEventListener('input', checkMatch);
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    form.classList.add('was-validated');
+    checkMatch();
+    success.style.display = form.checkValidity() ? 'block' : 'none';
+  });
+</script>
+</body>
+</html>

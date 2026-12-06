@@ -1,0 +1,15 @@
+=== Lab 05 - Task 1: Explicit Waits on demoqa.com/dynamic-properties ===
+Page opened: demosite
+
+Initial state:
+   'Will enable 5 seconds' enabled : False
+   'Color Change' text colour      : rgba(255, 255, 255, 1)
+   'Visible After 5 Seconds' shown : False
+
+[1] 'Will enable 5 seconds' became clickable after 5.71 s -> clicked
+[2] 'Color Change' changed colour after 6.27 s: rgba(255, 255, 255, 1) -> rgba(220, 53, 69, 1) -> clicked
+[3] 'Visible After 5 Seconds' became visible after 6.47 s -> clicked
+
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-05\Output\screenshots\task-01-output.png
+Result: all three dynamic buttons handled with explicit waits - PASS
+Browser closed.

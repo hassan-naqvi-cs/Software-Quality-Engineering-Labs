@@ -1,0 +1,22 @@
+=== Lab 07 - Task 21: Password Confirmation Validation ===
+Test page opened: Registration Form - Password Confirmation Test
+
+Test 1 - MISMATCH  (password='Secret@123', confirm='Secret@321')
+   valid      : False
+   message    : Passwords do not match
+   error_text : Passwords do not match
+   border     : rgb(220, 53, 69)
+   success    : False
+   Result     : PASS (error shown, form blocked)
+
+Test 2 - MATCH     (password='Secret@123', confirm='Secret@123')
+   valid      : True
+   message    : -
+   error_text : -
+   border     : rgb(40, 167, 69)
+   success    : True
+   Result     : PASS (no error, form submitted)
+
+Screenshots saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-07\Output\screenshots\task-03-mismatch.png and C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-07\Output\screenshots\task-03-match.png
+Overall result: PASS
+Browser closed.

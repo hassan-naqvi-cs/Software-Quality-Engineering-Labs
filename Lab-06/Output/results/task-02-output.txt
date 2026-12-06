@@ -1,0 +1,8 @@
+=== Lab 06 - Task 2: Header Element Screenshot ===
+Page opened: Welcome to Python.org
+Header located with: By.CSS_SELECTOR = 'header.main-header'
+Header size (w x h): 1905 x 561 px
+
+Full page screenshot saved : C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Output\screenshots\task-02-fullpage.png
+Header-only screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Output\screenshots\task-02-header.png
+Browser closed.

@@ -1,0 +1,19 @@
+=== Lab 06 - Task 1: Screenshots of 3 Websites ===
+
+[1] https://www.wikipedia.org
+    Page title : Wikipedia
+    Saved file : task-01-wikipedia.png  (130.7 KB)
+
+[2] https://www.python.org
+    Page title : Welcome to Python.org
+    Saved file : task-01-python.png  (169.9 KB)
+
+[3] https://www.selenium.dev
+    Page title : Selenium
+    Saved file : task-01-selenium.png  (137.6 KB)
+
+get_screenshot_as_base64() length : 187908 characters
+get_screenshot_as_png() size       : 140929 bytes
+
+All screenshots saved in: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-06\Output\screenshots
+Browser closed.
