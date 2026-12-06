@@ -1,0 +1,11 @@
+=== Exercise 4: Checkbox State Verification ===
+Page opened: demosite
+Checkbox located: Hobbies -> Sports
+
+Step 1 - Initial state       : False
+Step 2 - After 1st click     : True -> PASS (state changed)
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-03\Output\screenshots\task-02-output.png
+Step 3 - After 2nd click     : False -> PASS (back to original)
+
+Overall result: PASS
+Browser closed.

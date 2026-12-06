@@ -1,0 +1,14 @@
+=== Exercise 3: Registration Form Basics ===
+Page opened: demosite
+
+Field            | Actual                     | Expected                   | Result
+------------------------------------------------------------------------------------------
+First Name       | Hassan                     | Hassan                     | PASS
+Last Name        | Naqvi                      | Naqvi                      | PASS
+Email            | hassan.naqvi@example.com   | hassan.naqvi@example.com   | PASS
+Gender selected  | True                       | True                       | PASS
+Mobile           | 0312345678                 | 0312345678                 | PASS
+
+Overall result: ALL VALUES VERIFIED - PASS
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-03\Output\screenshots\task-01-output.png
+Browser closed.

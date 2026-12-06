@@ -1,0 +1,25 @@
+=== Exercise 5: Radio Button Selection ===
+Page opened: demosite
+Radio options found: ['Male', 'Female', 'Other']
+
+Initial states:
+   Male   : False
+   Female : False
+   Other  : False
+
+After selecting 'Male':
+   Male   : True
+   Female : False
+   Other  : False
+   Verification: PASS (only Male selected)
+
+After selecting 'Female':
+   Male   : False
+   Female : True
+   Other  : False
+   Verification: PASS (Female selected, Male auto-deselected)
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-03\Output\screenshots\task-03-output.png
+
+Observation: In the same radio group only ONE option can stay selected.
+Overall result: PASS
+Browser closed.

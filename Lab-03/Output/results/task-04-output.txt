@@ -1,0 +1,24 @@
+=== Exercise 6: Dropdown Selection ===
+Page opened: demosite
+
+Available options (index: text / value):
+   0: Red / red
+   1: Blue / 1
+   2: Green / 2
+   3: Yellow / 3
+   4: Purple / 4
+   5: Black / 5
+   6: White / 6
+   7: Voilet / 7
+   8: Indigo / 8
+   9: Magenta / 9
+   10: Aqua / 10
+
+Default                      -> selected: 'Red' (value = red)
+select_by_visible_text('Purple') -> selected: 'Purple' (value = 4)
+select_by_index(2)           -> selected: 'Green' (value = 2)
+select_by_value('6')         -> selected: 'White' (value = 6)
+
+Overall result: PASS
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-03\Output\screenshots\task-04-output.png
+Browser closed.
