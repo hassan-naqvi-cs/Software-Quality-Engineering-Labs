@@ -1,0 +1,10 @@
+=== Lab 04 - Task 2: Dismiss a Confirm Dialog ===
+Page opened: demosite
+
+Confirm text : Do you confirm action?
+Action       : dismiss()  -> Cancel clicked
+Page result  : You selected Cancel
+Verification : 'Cancel' found in result text - PASS
+
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-04\Output\screenshots\task-02-output.png
+Browser closed.

@@ -1,0 +1,10 @@
+=== Lab 04 - Task 3: Prompt Dialog ===
+Page opened: demosite
+
+Prompt message: Please enter your name
+Entered name  : S.M. Hassan Naqvi
+Page response : You entered S.M. Hassan Naqvi
+Verification  : name appears in the response text - PASS
+
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-04\Output\screenshots\task-03-output.png
+Browser closed.

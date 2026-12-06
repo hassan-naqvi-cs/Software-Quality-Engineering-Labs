@@ -1,0 +1,18 @@
+=== Lab 04 - Task 1: Simple Alert, Confirm and Prompt ===
+Page opened: demosite
+
+[1] SIMPLE ALERT
+    Alert text : You clicked a button
+    Action     : accept()  -> OK clicked
+
+[2] CONFIRM DIALOG
+    Confirm text: Do you confirm action?
+    Action      : accept()  -> page shows: You selected Ok
+
+[3] PROMPT DIALOG
+    Prompt text : Please enter your name
+    Action      : send_keys('S.M. Hassan Naqvi') + accept()  -> page shows: You entered S.M. Hassan Naqvi
+
+Screenshot saved: C:\Users\ahmed ali\Downloads\Software-Quality-Engineering-Labs\Software-Quality-Engineering-Labs\Lab-04\Output\screenshots\task-01-output.png
+Result: all three dialog types handled - PASS
+Browser closed.
